@@ -29,6 +29,9 @@
       background:#084298;
       padding:10px;
       text-align:center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
     }
 
     nav a{
@@ -85,6 +88,7 @@
       border-radius:5px;
       cursor:pointer;
       font-size:16px;
+      width: 100%;
     }
 
     button:hover{
@@ -121,55 +125,42 @@
 
   <div class="container">
 
-    <!-- Delivery Section -->
     <div class="section" id="delivery">
       <h2>Codso Delivery</h2>
-
-      <form>
-        <input type="text" placeholder="Magacaaga" required>
-
-        <input type="tel" placeholder="Lambarkaaga" required>
-
-        <input type="text" placeholder="Goobta aad joogto" required>
-
-        <textarea rows="4" placeholder="Qor waxa aad rabto in laguu keeno"></textarea>
-
+      <form action="https://formspree.io/f/GALI_LINK_A_FORMSPREE" method="POST">
+        <input type="hidden" name="_subject" value="Codsi Delivery Cusub!">
+        <input type="text" name="Magaca" placeholder="Magacaaga" required>
+        <input type="tel" name="Phone" placeholder="Lambarkaaga" required>
+        <input type="text" name="Address" placeholder="Goobta aad joogto" required>
+        <textarea name="Faahfaahin" rows="4" placeholder="Qor waxa aad rabto in laguu keeno"></textarea>
         <button type="submit">Dir Codsiga</button>
       </form>
     </div>
 
-    <!-- Order Section -->
     <div class="section" id="order">
       <h2>Soo Gudbi Baahidaada</h2>
-
-      <form>
-        <input type="text" placeholder="Magacaaga">
-
-        <input type="email" placeholder="Email-kaaga">
-
-        <select>
-          <option>Dooro Qaybta</option>
-          <option>Cunto</option>
-          <option>Dharka</option>
-          <option>Qalabka</option>
-          <option>Kale</option>
+      <form action="https://formspree.io/f/GALI_LINK_A_FORMSPREE" method="POST">
+        <input type="hidden" name="_subject" value="Dalab Cusub!">
+        <input type="text" name="Magaca" placeholder="Magacaaga">
+        <input type="email" name="Email" placeholder="Email-kaaga">
+        <select name="Qaybta">
+          <option value="Ma dooran">Dooro Qaybta</option>
+          <option value="Cunto">Cunto</option>
+          <option value="Dharka">Dharka</option>
+          <option value="Qalabka">Qalabka</option>
+          <option value="Kale">Kale</option>
         </select>
-
-        <textarea rows="5" placeholder="Qor baahidaada ama dalabkaaga"></textarea>
-
+        <textarea name="Dalabka" rows="5" placeholder="Qor baahidaada ama dalabkaaga"></textarea>
         <button type="submit">Gudbi Dalabka</button>
       </form>
     </div>
 
-    <!-- Complaint Section -->
     <div class="section" id="complaint">
       <h2>Cabashooyinka Macaamiisha</h2>
-
-      <form>
-        <input type="text" placeholder="Magacaaga">
-
-        <textarea rows="5" placeholder="Qor cabashadaada"></textarea>
-
+      <form action="https://formspree.io/f/GALI_LINK_A_FORMSPREE" method="POST">
+        <input type="hidden" name="_subject" value="Cabasho Cusub!">
+        <input type="text" name="Magaca" placeholder="Magacaaga">
+        <textarea name="Cabashada" rows="5" placeholder="Qor cabashadaada"></textarea>
         <button type="submit">Dir Cabashada</button>
       </form>
     </div>
