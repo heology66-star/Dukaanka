@@ -118,17 +118,11 @@
     <a href="#complaint">Cabasho</a>
   </nav>
 
-  <section class="hero">
-    <h1>Degdeg u Dalbo Alaabtaada</h1>
-    <p>Waxaan kuu keeneynaa adeeg delivery oo fudud oo ammaan ah.</p>
-  </section>
-
   <div class="container">
 
     <div class="section" id="delivery">
       <h2>Codso Delivery</h2>
       <form action="https://formspree.io/f/xwvyryjb" method="POST">
-        <input type="hidden" name="_subject" value="Codsi Delivery Cusub!">
         <input type="text" name="Magaca" placeholder="Magacaaga" required>
         <input type="tel" name="Phone" placeholder="Lambarkaaga" required>
         <input type="text" name="Address" placeholder="Goobta aad joogto" required>
@@ -140,28 +134,16 @@
     <div class="section" id="order">
       <h2>Soo Gudbi Baahidaada</h2>
       <form action="https://formspree.io/f/xwvyryjb" method="POST">
-        <input type="hidden" name="_subject" value="Dalab Cusub!">
         <input type="text" name="Magaca" placeholder="Magacaaga">
-        <input type="email" name="Email" placeholder="Email-kaaga">
+        <input type="email" name="Email" placeholder="Email-kaaga (waa ikhtiyaari)">
         <select name="Qaybta">
           <option value="Ma dooran">Dooro Qaybta</option>
           <option value="Cunto">Cunto</option>
           <option value="Dharka">Dharka</option>
           <option value="Qalabka">Qalabka</option>
-          <option value="Kale">Kale</option>
         </select>
         <textarea name="Dalabka" rows="5" placeholder="Qor baahidaada ama dalabkaaga"></textarea>
         <button type="submit">Gudbi Dalabka</button>
-      </form>
-    </div>
-
-    <div class="section" id="complaint">
-      <h2>Cabashooyinka Macaamiisha</h2>
-      <form action="https://formspree.io/f/xwvyryjb" method="POST">
-        <input type="hidden" name="_subject" value="Cabasho Cusub!">
-        <input type="text" name="Magaca" placeholder="Magacaaga">
-        <textarea name="Cabashada" rows="5" placeholder="Qor cabashadaada"></textarea>
-        <button type="submit">Dir Cabashada</button>
       </form>
     </div>
 
